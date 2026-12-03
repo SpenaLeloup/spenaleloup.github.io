@@ -1,0 +1,83 @@
+/* ==========================================================================
+   Sections de la page
+   ========================================================================== */
+.section { padding-block: var(--space-section); }
+.section__head { margin-bottom: var(--space-7); max-width: 48rem; }
+
+/* Accueil */
+.hero { padding-block: clamp(4rem, 2rem + 8vw, 8rem) var(--space-section); }
+.hero__inner {
+  display: grid;
+  gap: var(--space-7);
+  align-items: center;
+}
+.hero__title { font-size: var(--text-h1); max-width: 18ch; }
+.hero__lead { margin-top: var(--space-5); max-width: 36rem; font-size: var(--text-lg); }
+.hero .btn-row { margin-top: var(--space-6); }
+
+@media (min-width: 60rem) {
+  .hero__inner { grid-template-columns: 1.5fr 1fr; }
+}
+
+/* Projets */
+.project-grid {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+}
+.project { display: flex; flex-direction: column; gap: var(--space-4); }
+.project__label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--space-1);
+}
+.project .link-arrow { margin-top: auto; align-self: flex-start; padding-block: var(--space-2); }
+.project__slot {
+  display: grid;
+  place-items: center;
+  min-height: 9rem;
+  margin-top: auto;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius);
+}
+.project__slot p { font-family: var(--font-mono); font-size: 0.75rem; }
+
+@media (min-width: 60rem) {
+  .project-grid { grid-template-columns: repeat(2, 1fr); }
+  .project--featured { grid-column: 1 / -1; }
+}
+
+/* Compétences */
+.skill-grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+}
+.skill__group {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-accent);
+  letter-spacing: 0;
+}
+.skill ul { display: grid; gap: var(--space-2); }
+.skill li::before { content: "> "; font-family: var(--font-mono); color: var(--color-text-dim); }
+
+/* À propos */
+.about__title { font-size: clamp(1.25rem, 1rem + 1.2vw, 1.75rem); line-height: 1.35; }
+.prose { display: grid; gap: var(--space-4); max-width: 40rem; font-size: var(--text-lg); }
+
+/* Contact */
+.contact__inner { text-align: center; }
+.contact__lead { margin: var(--space-4) auto var(--space-6); max-width: 30rem; font-size: var(--text-lg); }
+
+/* Pied de page */
+.site-footer {
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+}
+.site-footer p { font-family: var(--font-mono); font-size: var(--text-sm); }
