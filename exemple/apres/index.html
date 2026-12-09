@@ -5,79 +5,221 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <link rel="icon" href="data:,">
-  <title>Atelier Bois &amp; Fils, menuiserie à Nancy (exemple fictif)</title>
-  <meta name="description" content="Exemple fictif : le même site d'artisan, refait léger et accessible.">
+  <title>Atelier Bois &amp; Fils, menuiserie sur mesure à Nancy (exemple fictif)</title>
+  <meta name="description" content="Exemple fictif réalisé par AC Développement : site vitrine d'une menuiserie, léger et accessible.">
+  <meta name="theme-color" content="#1c1714">
+  <link rel="preload" as="image" type="image/avif" imagesrcset="img/hero-800.avif 800w, img/hero-1600.avif 1600w" imagesizes="100vw" fetchpriority="high">
   <style>
-    :root{--bois:#6b3f1d;--fond:#faf7f2;--texte:#1f1a15;--doux:#5b524a}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--fond);color:var(--texte);font:1.05rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-    a{color:var(--bois)}
-    .demo{background:#ffcc00;color:#111;font-weight:600;text-align:center;padding:.5rem}
-    .demo a{color:#111}
-    .wrap{max-width:60rem;margin:auto;padding:0 1.25rem}
-    header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 1.5rem;padding-block:1rem}
-    header strong{font-size:1.15rem}
-    nav a{margin-left:1.25rem;color:var(--texte);text-decoration:none;display:inline-block;padding:.5rem 0}
-    nav a:first-child{margin-left:0}
-    .hero{display:grid;gap:1.5rem;padding-block:1.5rem 2.5rem}
-    .hero img{width:100%;height:auto;border-radius:6px;display:block}
-    h1{font-size:clamp(1.8rem,1.2rem + 2.5vw,2.7rem);line-height:1.15;margin:0}
-    h2{font-size:1.5rem;margin:0 0 1rem}
-    h3{margin:0 0 .25rem;font-size:1.1rem}
-    p{margin:0}
-    .lead{color:var(--doux);margin-top:.75rem}
-    .btn{display:inline-block;margin-top:1.25rem;padding:.8rem 1.4rem;background:var(--bois);color:#fff;border-radius:6px;text-decoration:none;font-weight:700}
-    section{padding-block:2rem}
-    .services{display:grid;gap:1.25rem}
-    .services p{color:var(--doux)}
-    footer{padding-block:1.5rem;color:var(--doux);font-size:.9rem}
-    @media(min-width:48rem){.hero{grid-template-columns:1.1fr 1fr;align-items:center}.services{grid-template-columns:repeat(3,1fr)}}
+    :root {
+      --sombre: #1c1714;
+      --bois: #a0602c;
+      --bois-fonce: #7d4719;
+      --texte: #221d19;
+      --doux: #5e554d;
+      --filet: #e6e0da;
+      --fond-alt: #f4f1ee;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--texte); background: #fff; font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: var(--bois-fonce); }
+    h1, h2, h3 { margin: 0; line-height: 1.15; letter-spacing: -0.01em; }
+    h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.3rem); }
+    h3 { font-size: 1.1rem; }
+    p { margin: 0; }
+    .wrap { width: 100%; max-width: 72rem; margin: auto; padding-inline: clamp(1.25rem, 4vw, 2.5rem); }
+    .btn { display: inline-flex; align-items: center; min-height: 48px; padding: .75rem 1.4rem; border-radius: 4px; font-weight: 700; text-decoration: none; }
+    .btn--plein { background: var(--bois); color: #fff; }
+    .btn--plein:hover { background: var(--bois-fonce); }
+    .btn--contour { border: 2px solid rgb(255 255 255 / .7); color: #fff; }
+    .btn--contour:hover { background: rgb(255 255 255 / .12); }
+    :focus-visible { outline: 3px solid var(--bois); outline-offset: 2px; }
+
+    .demo { margin: 0; padding: .45rem 1rem; background: #ffcc00; color: #111; font-size: .9rem; font-weight: 600; text-align: center; }
+    .demo a { color: #111; }
+
+    /* En-tête posé sur la photo */
+    .hero { position: relative; color: #fff; background: var(--sombre); isolation: isolate; }
+    .hero picture, .hero picture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+    .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgb(20 15 12 / .88) 0%, rgb(20 15 12 / .55) 55%, rgb(20 15 12 / .25) 100%); }
+    .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; padding-block: 1.25rem; }
+    .logo { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.15rem; letter-spacing: .02em; }
+    .logo span { display: block; font-size: .8rem; font-weight: 500; letter-spacing: .08em; opacity: .8; }
+    .top nav { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+    .top nav a { color: #fff; text-decoration: none; padding-block: .5rem; }
+    .top nav a:hover { text-decoration: underline; }
+    .hero__body { padding-block: clamp(4rem, 10vw, 8rem) clamp(4rem, 9vw, 7rem); max-width: 40rem; }
+    .hero h1 { font-size: clamp(2.2rem, 1.4rem + 4vw, 4rem); font-weight: 800; }
+    .hero__lead { margin-top: 1.25rem; font-size: 1.2rem; color: rgb(255 255 255 / .88); }
+    .hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+
+    /* Atouts */
+    .atouts { border-bottom: 1px solid var(--filet); }
+    .atouts ul { list-style: none; margin: 0 auto; padding: 1.75rem clamp(1.25rem, 4vw, 2.5rem); display: grid; gap: 1rem 2rem; }
+    .atouts li { font-weight: 600; }
+    .atouts li span { display: block; font-weight: 400; color: var(--doux); font-size: .95rem; }
+
+    section { padding-block: clamp(3rem, 7vw, 5.5rem); }
+    .intro { max-width: 38rem; margin-top: .75rem; color: var(--doux); }
+
+    /* Réalisations */
+    .galerie { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1.5rem; }
+    .galerie figure { margin: 0; }
+    .galerie img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
+    .galerie figcaption { margin-top: .75rem; }
+    .galerie figcaption span { display: block; color: var(--doux); font-size: .95rem; }
+
+    /* Atelier */
+    .atelier { background: var(--fond-alt); }
+    .atelier .wrap { display: grid; gap: 2.5rem; align-items: center; }
+    .atelier img { border-radius: 4px; width: 100%; }
+    .etapes { list-style: none; margin: 1.75rem 0 0; padding: 0; counter-reset: e; display: grid; gap: 1.25rem; }
+    .etapes li { counter-increment: e; display: grid; grid-template-columns: 2.5rem 1fr; gap: .25rem 1rem; }
+    .etapes li::before { content: counter(e); grid-row: span 2; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--sombre); color: #fff; font-weight: 700; }
+    .etapes p { color: var(--doux); }
+
+    /* Contact */
+    .contact { background: var(--sombre); color: #fff; }
+    .contact .wrap { display: grid; gap: 2rem; }
+    .contact p { color: rgb(255 255 255 / .8); margin-top: .75rem; }
+    .contact a { color: #fff; }
+    .tel { display: inline-block; margin-top: 1.25rem; font-size: clamp(1.8rem, 1.2rem + 3vw, 2.8rem); font-weight: 800; text-decoration: none; }
+    .tel:hover { color: #e9b47f; }
+    .infos { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; align-content: start; }
+    .infos li { padding-bottom: 1rem; border-bottom: 1px solid rgb(255 255 255 / .15); }
+    .infos strong { display: block; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: rgb(255 255 255 / .65); font-weight: 600; }
+
+    footer { background: var(--sombre); color: rgb(255 255 255 / .65); border-top: 1px solid rgb(255 255 255 / .12); font-size: .9rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding-block: 1.25rem 5.5rem; }
+    footer a { color: rgb(255 255 255 / .85); }
+
+    /* Bouton d'appel fixe sur mobile */
+    .appel { position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 5; justify-content: center; box-shadow: 0 6px 20px rgb(0 0 0 / .3); }
+
+    @media (min-width: 48rem) {
+      .atouts ul { grid-template-columns: repeat(3, 1fr); }
+      .galerie { grid-template-columns: repeat(3, 1fr); }
+      .atelier .wrap { grid-template-columns: 1fr 1fr; gap: 4rem; }
+      .contact .wrap { grid-template-columns: 1.2fr 1fr; gap: 4rem; }
+      .appel { display: none; }
+      footer .wrap { padding-bottom: 1.25rem; }
+    }
   </style>
 </head>
 <body>
-  <p class="demo">Exemple fictif, version « après ». <a href="../../#avant-apres">Retour au portfolio</a></p>
-  <header>
+  <p class="demo">Exemple fictif réalisé par AC Développement. <a href="../../#avant-apres">Retour au portfolio</a></p>
+
+  <header class="hero">
+    <picture>
+      <source type="image/avif" srcset="img/hero-800.avif 800w, img/hero-1600.avif 1600w" sizes="100vw">
+      <img src="img/hero-1600.webp" srcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1101" fetchpriority="high">
+    </picture>
+    <div class="wrap top">
+      <a class="logo" href="#">Atelier Bois &amp; Fils<span>Menuiserie, Nancy</span></a>
+      <nav aria-label="Navigation principale">
+        <a href="#realisations">Réalisations</a>
+        <a href="#atelier">L'atelier</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
     <div class="wrap">
-      <strong>Atelier Bois &amp; Fils</strong>
-      <nav aria-label="Navigation principale"><a href="#services">Services</a><a href="#atelier">L'atelier</a><a href="#contact">Contact</a></nav>
+      <div class="hero__body">
+        <h1>Menuiserie sur mesure à Nancy</h1>
+        <p class="hero__lead">Cuisines, escaliers, portes et placards fabriqués dans notre atelier, puis posés chez vous par la même équipe.</p>
+        <p class="hero__actions">
+          <a class="btn btn--plein" href="#contact">Demander un devis</a>
+          <a class="btn btn--contour" href="#realisations">Voir nos réalisations</a>
+        </p>
+      </div>
     </div>
   </header>
 
-  <main class="wrap">
-    <div class="hero">
-      <div>
-        <h1>Menuiserie sur mesure à Nancy</h1>
-        <p class="lead">Cuisines, escaliers, portes et fenêtres. Du devis à la pose, depuis trois générations.</p>
-        <a class="btn" href="tel:+33123456789">Appeler l'atelier</a>
-      </div>
-      <picture>
-        <source srcset="atelier.avif" type="image/avif">
-        <img src="atelier.webp" alt="Planche de bois travaillée à l'atelier" width="800" height="533" fetchpriority="high">
-      </picture>
+  <main>
+    <div class="atouts">
+      <ul class="wrap">
+        <li>Devis gratuit<span>Visite chez vous et chiffrage détaillé</span></li>
+        <li>Fabrication à l'atelier<span>Chaque pièce est faite à vos mesures</span></li>
+        <li>Pose comprise<span>Une seule équipe du début à la fin</span></li>
+      </ul>
     </div>
 
-    <section id="services" aria-labelledby="services-titre">
-      <h2 id="services-titre">Nos services</h2>
-      <div class="services">
-        <div><h3>Cuisines</h3><p>Cuisines sur mesure, en bois massif ou en panneaux.</p></div>
-        <div><h3>Escaliers</h3><p>Escaliers droits, quart tournant ou hélicoïdaux.</p></div>
-        <div><h3>Portes et fenêtres</h3><p>Pose et rénovation de menuiseries intérieures et extérieures.</p></div>
+    <section id="realisations" aria-labelledby="real-titre">
+      <div class="wrap">
+        <h2 id="real-titre">Nos réalisations</h2>
+        <p class="intro">Quelques chantiers récents, de la cuisine complète à la porte d'entrée.</p>
+        <ul class="galerie">
+          <li>
+            <figure>
+              <picture>
+                <source type="image/avif" srcset="img/cuisine-640.avif">
+                <img src="img/cuisine-640.webp" alt="Cuisine avec un grand îlot en bois massif et des tabourets" width="640" height="427" loading="lazy" decoding="async">
+              </picture>
+              <figcaption><strong>Cuisine et îlot central</strong><span>Plateau en bois massif, rangements sur mesure</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <picture>
+                <source type="image/avif" srcset="img/escalier-640.avif">
+                <img src="img/escalier-640.webp" alt="Escalier droit aux marches en bois" width="640" height="800" loading="lazy" decoding="async">
+              </picture>
+              <figcaption><strong>Escalier droit</strong><span>Marches en bois, finition huilée</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <picture>
+                <source type="image/avif" srcset="img/porte-640.avif">
+                <img src="img/porte-640.webp" alt="Porte d'entrée cintrée en bois sur une façade ancienne" width="640" height="853" loading="lazy" decoding="async">
+              </picture>
+              <figcaption><strong>Porte d'entrée cintrée</strong><span>Restauration sur une façade ancienne</span></figcaption>
+            </figure>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section id="atelier" aria-labelledby="atelier-titre">
-      <h2 id="atelier-titre">L'atelier</h2>
-      <p>Atelier Bois &amp; Fils est une entreprise fictive, créée pour cette démonstration. Elle travaille le bois dans la région de Nancy, du devis à la pose.</p>
+    <section class="atelier" id="atelier" aria-labelledby="atelier-titre">
+      <div class="wrap">
+        <picture>
+          <source type="image/avif" srcset="img/mains-640.avif">
+          <img src="img/mains-640.webp" alt="Mains d'un menuisier qui trace une planche, entourées de copeaux" width="640" height="427" loading="lazy" decoding="async">
+        </picture>
+        <div>
+          <h2 id="atelier-titre">Comment ça se passe</h2>
+          <ol class="etapes">
+            <li><h3>On vient voir votre projet</h3><p>Prise de mesures et conseils sur place, puis devis détaillé.</p></li>
+            <li><h3>On fabrique à l'atelier</h3><p>Choix du bois avec vous, fabrication dans notre atelier.</p></li>
+            <li><h3>On pose chez vous</h3><p>Pose, réglages et finitions, et on repart en laissant propre.</p></li>
+          </ol>
+        </div>
+      </div>
     </section>
 
-    <section id="contact" aria-labelledby="contact-titre">
-      <h2 id="contact-titre">Contact</h2>
-      <p>Téléphone : <a href="tel:+33123456789">01 23 45 67 89</a></p>
-      <p>Mail : <a href="mailto:contact@example.com">contact@example.com</a></p>
-      <p>Zone : Nancy et alentours</p>
+    <section class="contact" id="contact" aria-labelledby="contact-titre">
+      <div class="wrap">
+        <div>
+          <h2 id="contact-titre">Parlons de votre projet</h2>
+          <p>Appelez-nous ou envoyez un message avec quelques photos de la pièce.</p>
+          <a class="tel" href="tel:+33123456789">01 23 45 67 89</a>
+        </div>
+        <ul class="infos">
+          <li><strong>Mail</strong><a href="mailto:contact@example.com">contact@example.com</a></li>
+          <li><strong>Zone d'intervention</strong>Nancy et 40 km autour</li>
+          <li><strong>Horaires</strong>Du lundi au vendredi, 8 h à 18 h</li>
+        </ul>
+      </div>
     </section>
   </main>
 
-  <footer class="wrap">© Atelier Bois &amp; Fils (entreprise fictive)</footer>
+  <footer>
+    <div class="wrap">
+      <p>Atelier Bois &amp; Fils est une entreprise fictive. Site réalisé par <a href="../../">AC Développement</a>.</p>
+      <p>Photos : <a href="https://unsplash.com/fr/licence">Unsplash</a></p>
+    </div>
+  </footer>
+
+  <a class="btn btn--plein appel" href="tel:+33123456789">Appeler l'atelier</a>
 </body>
 </html>
