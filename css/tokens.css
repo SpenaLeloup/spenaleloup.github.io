@@ -1,30 +1,32 @@
 /* ==========================================================================
    Design tokens
    Toutes les valeurs partagées du site. Les composants n'utilisent que ces
-   variables, ce qui permet de réutiliser la base pour d'autres sites.
+   variables : changer ce fichier suffit pour décliner la base sur un autre site.
+   Thème clair « papier » par défaut, thème sombre automatique selon le système.
    ========================================================================== */
 :root {
   /* Couleurs */
-  --color-bg: #0a0a0f;
-  --color-bg-card: #15151d;
-  --color-border: #24242f;
-  --color-text: #e8e8ec;
-  --color-text-dim: #8d8d99;
-  --color-accent: #3dffb0;
-  --color-accent-hover: #6fffc5;
-  --color-on-accent: #06120c;
-  --color-grid: rgb(255 255 255 / 0.025);
+  --color-bg: #f3efe6;        /* papier */
+  --color-surface: #ebe5d8;
+  --color-rule: #d3cab8;      /* filets */
+  --color-text: #1c1a17;      /* encre */
+  --color-text-dim: #5a5449;
+  --color-accent: #a3311d;    /* rouge brique, clin d'œil au rouge pompier */
+  --color-accent-hover: #7f2414;
+  --color-on-accent: #fbf8f2;
 
   /* Typographie : piles système, aucune police téléchargée */
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Charter, "Bitstream Charter", "URW Palladio L", Georgia, serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
-  --text-sm: 0.875rem;
+  --text-xs: 0.78rem;
+  --text-sm: 0.9rem;
   --text-base: 1rem;
   --text-lg: 1.125rem;
-  --text-h3: 1.25rem;
-  --text-h2: clamp(1.75rem, 1.2rem + 2.4vw, 2.6rem);
-  --text-h1: clamp(2.25rem, 1.3rem + 4.4vw, 4.4rem);
+  --text-h3: 1.3rem;
+  --text-h2: clamp(1.6rem, 1.2rem + 1.6vw, 2.2rem);
+  --text-h1: clamp(2.1rem, 1.3rem + 3.2vw, 3.6rem);
 
   /* Espacements */
   --space-1: 0.25rem;
@@ -34,17 +36,27 @@
   --space-5: 1.5rem;
   --space-6: 2rem;
   --space-7: 3rem;
-  --space-8: 5rem;
-  --space-section: clamp(4.5rem, 3rem + 6vw, 7.5rem);
+  --space-section: clamp(2.5rem, 1.5rem + 3vw, 4rem);
 
   /* Formes */
-  --radius: 10px;
-  --radius-pill: 999px;
-  --container: 70rem;
-  --gutter: clamp(1rem, 0.5rem + 2.5vw, 2rem);
-  --header-h: 4rem;
+  --radius: 4px;
+  --container: 68rem;
+  --gutter: clamp(1.25rem, 0.5rem + 3vw, 2.5rem);
 
   /* Mouvement */
-  --duration: 200ms;
+  --duration: 180ms;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #15130f;
+    --color-surface: #1e1b16;
+    --color-rule: #37312a;
+    --color-text: #ece6da;
+    --color-text-dim: #aaa293;
+    --color-accent: #e88a6f;
+    --color-accent-hover: #f2a48d;
+    --color-on-accent: #1a0e0a;
+  }
 }
