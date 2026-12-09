@@ -9,20 +9,13 @@
   min-height: 48px;
   padding: var(--space-3) var(--space-5);
   border-radius: var(--radius);
-  background: var(--color-navy);
-  color: var(--color-on-navy);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
   font-weight: 700;
   text-decoration: none;
   transition: background-color var(--duration);
 }
-.btn:hover { background: var(--color-navy-hover); color: var(--color-on-navy); }
-
-/* Surlignage façon bande réfléchissante */
-.hl {
-  background: linear-gradient(transparent 58%, var(--color-yellow) 58%, var(--color-yellow) 92%, transparent 92%);
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-}
+.btn:hover { background: var(--color-accent-hover); color: var(--color-on-accent); }
 
 /* Étiquette */
 .tag {

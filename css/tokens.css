@@ -2,19 +2,18 @@
    Design tokens
    Toutes les valeurs partagées du site. Les composants n'utilisent que ces
    variables : changer ce fichier suffit pour décliner la base sur un autre site.
-   Couleurs : bleu marine et jaune de signalisation.
+   Thème sombre, un seul accent jaune.
    ========================================================================== */
 :root {
   /* Couleurs */
-  --color-bg: #ffffff;
-  --color-bg-alt: #f2f4f7;
-  --color-line: #dde1e8;
-  --color-text: #14181f;
-  --color-text-dim: #4a5260;
-  --color-navy: #1b2a4a;
-  --color-navy-hover: #2c4373;
-  --color-yellow: #ffcc00;
-  --color-on-navy: #ffffff;
+  --color-bg: #12151b;
+  --color-bg-alt: #1a1e26;
+  --color-line: #2a303b;
+  --color-text: #e8eaed;
+  --color-text-dim: #a2a9b4;
+  --color-accent: #ffcc00;
+  --color-accent-hover: #ffdb4d;
+  --color-on-accent: #12151b;
 
   /* Typographie : piles système, aucune police téléchargée */
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;

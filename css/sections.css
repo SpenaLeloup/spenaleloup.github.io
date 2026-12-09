@@ -3,7 +3,6 @@
    ========================================================================== */
 
 /* En-tête */
-.site-header { border-top: 6px solid var(--color-navy); }
 .site-header__inner {
   display: flex;
   flex-wrap: wrap;
@@ -13,7 +12,7 @@
   padding-block: var(--space-4);
 }
 .brand {
-  color: var(--color-navy);
+  color: var(--color-text);
   font-weight: 800;
   text-decoration: none;
 }
@@ -24,7 +23,7 @@
   color: var(--color-text);
   text-decoration: none;
 }
-.nav a:hover { text-decoration: underline; text-decoration-color: var(--color-yellow); text-decoration-thickness: 3px; }
+.nav a:hover { text-decoration: underline; text-decoration-color: var(--color-accent); text-decoration-thickness: 3px; }
 
 /* Présentation */
 .intro {
@@ -51,8 +50,9 @@
 .photo__ph {
   display: grid;
   place-items: center;
-  background: var(--color-navy);
-  color: var(--color-yellow);
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-line);
+  color: var(--color-accent);
   font-size: 1.8rem;
   font-weight: 800;
 }
@@ -68,12 +68,7 @@
 }
 
 /* Preuve : les scores de ce site */
-.proof p {
-  padding: var(--space-4) var(--space-5);
-  border-left: 6px solid var(--color-yellow);
-  background: var(--color-bg-alt);
-  color: var(--color-text-dim);
-}
+.proof p { max-width: 40rem; color: var(--color-text-dim); }
 .proof strong { color: var(--color-text); }
 
 /* Blocs */
@@ -100,11 +95,11 @@
 .contact {
   margin-top: var(--space-section);
   padding-block: var(--space-7);
-  background: var(--color-navy);
-  color: var(--color-on-navy);
+  background: var(--color-bg-alt);
+  border-top: 1px solid var(--color-line);
 }
-.contact a { color: var(--color-on-navy); }
-.contact a:hover { color: var(--color-yellow); }
+.contact a { color: var(--color-text); }
+.contact a:hover { color: var(--color-accent); }
 .contact h2 { margin-bottom: var(--space-3); }
 .contact__mail {
   margin-block: var(--space-3) var(--space-4);
@@ -113,7 +108,7 @@
   overflow-wrap: anywhere;
 }
 .contact__mail a {
-  text-decoration-color: var(--color-yellow);
+  text-decoration-color: var(--color-accent);
   text-decoration-thickness: 3px;
 }
 

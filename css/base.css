@@ -32,15 +32,15 @@ p { margin: 0; }
 ul { margin: 0; padding: 0; list-style: none; }
 dl, dd { margin: 0; }
 
-a { color: var(--color-navy); text-underline-offset: 0.2em; }
-a:hover { color: var(--color-navy-hover); }
+a { color: var(--color-text); text-decoration-color: var(--color-accent); text-underline-offset: 0.2em; }
+a:hover { color: var(--color-accent); }
 
 :focus-visible {
-  outline: 3px solid var(--color-navy);
+  outline: 3px solid var(--color-accent);
   outline-offset: 2px;
 }
 
-::selection { background: var(--color-yellow); color: var(--color-text); }
+::selection { background: var(--color-accent); color: var(--color-on-accent); }
 
 /* Utilitaires */
 .container {
@@ -66,8 +66,8 @@ a:hover { color: var(--color-navy-hover); }
   top: -100px;
   z-index: 10;
   padding: var(--space-2) var(--space-4);
-  background: var(--color-yellow);
-  color: var(--color-text);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
 }
 .skip-link:focus { top: var(--space-4); }
 
