@@ -3,218 +3,183 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Alexis Couturier, développeur web et mobile</title>
-  <meta name="description" content="Alexis Couturier, étudiant en BUT3 Informatique (parcours DWM) et développeur indépendant. Sites vitrines légers, applications web et mobiles sur mesure.">
+  <title>Alexis Couturier, développeur web à Nancy</title>
+  <meta name="description" content="Alexis Couturier, développeur web et mobile à Nancy (AC Développement). Sites vitrines sobres, rapides et accessibles pour les artisans et indépendants.">
   <meta name="author" content="Alexis Couturier">
-  <meta name="theme-color" content="#0a0a0f">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15130f" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://spenaleloup.github.io/">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://spenaleloup.github.io/">
-  <meta property="og:title" content="Alexis Couturier, développeur web et mobile">
-  <meta property="og:description" content="Sites vitrines légers, applications web et mobiles sur mesure. Disponible en freelance le soir et le week-end.">
-  <!-- TODO étape 2 : ajouter og:image (capture 1200x630) -->
+  <meta property="og:title" content="Alexis Couturier, développeur web à Nancy">
+  <meta property="og:description" content="Sites vitrines sobres, rapides et accessibles, faits main pour les artisans et indépendants.">
+  <!-- TODO : ajouter og:image (1200x630) une fois la photo fournie -->
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/sections.css">
-  <script>document.documentElement.classList.add("js")</script>
   <script src="js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-  <header class="site-header">
-    <nav class="nav container" aria-label="Navigation principale">
-      <a class="nav__brand" href="#accueil">alexis<span class="accent">.</span>couturier</a>
-      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="visually-hidden">Ouvrir le menu</span>
-        <span class="nav__toggle-bar" aria-hidden="true"></span>
-      </button>
-      <ul class="nav__links" id="nav-links">
-        <li><a href="#projets">projets</a></li>
-        <li><a href="#competences">compétences</a></li>
-        <li><a href="#a-propos">à propos</a></li>
-        <li><a href="#contact">contact</a></li>
+  <header class="site-header container">
+    <a class="brand" href="#contenu">
+      <span class="brand__mark" aria-hidden="true">AC</span>
+      <span class="brand__name">Alexis Couturier</span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <ul class="nav">
+        <li><a href="#travaux">Travaux</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="contenu">
 
-    <!-- Accueil / pitch -->
-    <section class="hero" id="accueil" aria-labelledby="hero-titre">
-      <div class="container hero__inner">
-        <div class="hero__text">
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Disponible pour des missions freelance</p>
-          <h1 class="hero__title" id="hero-titre">
-            Je construis des sites et applications <span class="accent">qui sortent du lot.</span><span class="cursor" aria-hidden="true"></span>
-          </h1>
-          <p class="hero__lead">
-            Alexis Couturier, développeur web et mobile, actuellement en alternance chez
-            <strong>Rydge</strong>. Sites vitrines, intégration front-end et applications
-            Flutter sur mesure.
+    <!-- Présentation -->
+    <section class="intro container" aria-labelledby="intro-titre">
+      <div class="intro__text">
+        <p class="label">Développeur web &amp; mobile, Nancy</p>
+        <h1 id="intro-titre" class="intro__title">
+          Des sites sobres, rapides et faits main, pour celles et ceux qui font
+          <em>un vrai métier</em>.
+        </h1>
+        <p class="intro__lead">
+          Je m'appelle Alexis. Je conçois des sites vitrines pour les artisans et les
+          indépendants : clairs pour vos clients, légers pour la planète, et pensés pour
+          durer. Étudiant en BUT&nbsp;3 Informatique, en alternance chez Rydge, je travaille
+          pour vous en soirée et le week-end sous le nom d'<strong>AC&nbsp;Développement</strong>.
+        </p>
+        <p class="intro__actions">
+          <a class="btn" href="mailto:alexis.couturier.dev@gmail.com">M'écrire</a>
+          <a class="link" href="#travaux">Voir mes travaux</a>
+        </p>
+      </div>
+
+      <!--
+        Emplacement de la photo (une seule image sur tout le site).
+        Quand la photo sera fournie, remplacer le <div class="portrait__ph"> par :
+        <picture>
+          <source srcset="img/alexis.avif" type="image/avif">
+          <img src="img/alexis.webp" alt="Alexis Couturier" width="320" height="400"
+               fetchpriority="high" decoding="async">
+        </picture>
+        Cible : 320x400 px, moins de 25 Ko en AVIF.
+      -->
+      <figure class="portrait">
+        <div class="portrait__ph" role="img" aria-label="Emplacement de la photo d'Alexis Couturier">AC</div>
+        <figcaption>Alexis Couturier, Nancy, 2026</figcaption>
+      </figure>
+    </section>
+
+    <!-- Engagements mesurables : la promesse faite aux clients -->
+    <section class="pledge container" aria-labelledby="pledge-titre">
+      <h2 id="pledge-titre" class="visually-hidden">Ce que ce site prouve</h2>
+      <dl class="pledge__list">
+        <div><dt>Performance</dt><dd>100<small>/100</small></dd></div>
+        <div><dt>Accessibilité</dt><dd>100<small>/100</small></dd></div>
+        <div><dt>Poids de la page</dt><dd data-weight>&lt;25<small>&nbsp;Ko</small></dd></div>
+        <div><dt>Cookies et traceurs</dt><dd>0</dd></div>
+      </dl>
+      <p class="pledge__note">
+        Mesuré sur cette page même. C'est le niveau que je vise pour chaque site que je livre.
+      </p>
+    </section>
+
+    <!-- Travaux -->
+    <section class="block container" id="travaux" aria-labelledby="travaux-titre">
+      <header class="block__head">
+        <p class="label"><span class="numeral">I.</span>Travaux</p>
+        <h2 id="travaux-titre">Quelques réalisations</h2>
+      </header>
+
+      <ol class="works">
+        <li class="work">
+          <h3 class="work__title">Pifomètre</h3>
+          <p class="work__desc">
+            Convertisseur d'unités rapide et sans friction, en application mobile et en
+            version web. Mon projet le plus abouti, bientôt publié.
           </p>
-          <div class="btn-row">
-            <a class="btn btn--primary" href="#contact">Me contacter</a>
-            <a class="btn" href="#projets">Voir mes projets</a>
-          </div>
-        </div>
-
-        <div class="terminal">
-          <div class="terminal__bar" aria-hidden="true">
-            <span></span><span></span><span></span>
-            <p class="terminal__title">~/alexis</p>
-          </div>
-          <dl class="terminal__body">
-            <div><dt>formation</dt><dd>BUT3 Informatique, parcours DWM</dd></div>
-            <div><dt>école</dt><dd>IUT Charlemagne, Nancy</dd></div>
-            <div><dt>alternance</dt><dd>Rydge</dd></div>
-            <div><dt>entreprise</dt><dd>AC Développement</dd></div>
-            <div><dt>dispo</dt><dd>soirs et week-ends</dd></div>
-          </dl>
-        </div>
-      </div>
+          <p class="work__meta">Flutter · Dart · Web</p>
+        </li>
+        <li class="work">
+          <h3 class="work__title">Tableau de bord</h3>
+          <p class="work__desc">
+            Démo d'un tableau de bord avec filtres par période : le genre d'outil interne
+            qu'une petite entreprise peut utiliser au quotidien.
+          </p>
+          <p class="work__meta">JavaScript · SVG <span class="work__status">en cours</span></p>
+        </li>
+        <li class="work">
+          <h3 class="work__title">Générateur de palettes</h3>
+          <p class="work__desc">
+            Petit outil qui propose des palettes de couleurs harmonieuses, copiables en un
+            clic. Utile pour choisir l'identité d'un site.
+          </p>
+          <p class="work__meta">JavaScript <span class="work__status">en cours</span></p>
+        </li>
+      </ol>
     </section>
 
-    <!-- Projets -->
-    <section class="section" id="projets" aria-labelledby="projets-titre">
-      <div class="container">
-        <header class="section__head">
-          <p class="eyebrow"><span class="eyebrow__num">01</span>projets</p>
-          <h2 id="projets-titre">Quelques réalisations</h2>
-        </header>
+    <!-- Parcours : à propos + savoir-faire -->
+    <section class="block container" id="parcours" aria-labelledby="parcours-titre">
+      <header class="block__head">
+        <p class="label"><span class="numeral">II.</span>Parcours</p>
+        <h2 id="parcours-titre">Qui vous écrit</h2>
+      </header>
 
-        <div class="project-grid">
-          <article class="card project project--featured">
-            <div class="project__head">
-              <p class="project__label">projet phare</p>
-              <h3>Pifomètre</h3>
-            </div>
-            <p>
-              Convertisseur d'unités, pensé pour être rapide et sans friction. Décliné en
-              application mobile (Flutter) et en version web.
-            </p>
-            <ul class="tags" aria-label="Technologies">
-              <li>Flutter</li><li>Dart</li><li>Web</li>
-            </ul>
-            <!-- TODO : lien vers la version web ou le Play Store une fois l'appli déployée -->
-          </article>
-
-          <article class="card project">
-            <div class="project__head">
-              <p class="project__label">démo</p>
-              <h3>Dashboard interactif</h3>
-            </div>
-            <p>
-              Mini tableau de bord analytique avec filtres par période, entièrement interactif,
-              exactement comme ce que je peux livrer pour un client.
-            </p>
-            <ul class="tags" aria-label="Technologies">
-              <li>JavaScript</li><li>SVG</li>
-            </ul>
-            <div class="project__slot" data-demo="dashboard">
-              <p>démo interactive à venir</p>
-            </div>
-          </article>
-
-          <article class="card project">
-            <div class="project__head">
-              <p class="project__label">démo</p>
-              <h3>Générateur de palettes</h3>
-            </div>
-            <p>
-              Petit outil qui génère des palettes de couleurs harmonieuses à la volée, copiables
-              en un clic. Utile et un peu addictif.
-            </p>
-            <ul class="tags" aria-label="Technologies">
-              <li>JavaScript</li><li>Théorie des couleurs</li>
-            </ul>
-            <div class="project__slot" data-demo="palette">
-              <p>démo interactive à venir</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Compétences -->
-    <section class="section" id="competences" aria-labelledby="competences-titre">
-      <div class="container">
-        <header class="section__head">
-          <p class="eyebrow"><span class="eyebrow__num">02</span>compétences</p>
-          <h2 id="competences-titre">Ce que j'utilise au quotidien</h2>
-        </header>
-
-        <div class="skill-grid">
-          <div class="card skill">
-            <h3 class="skill__group">front-end</h3>
-            <ul><li>HTML5</li><li>CSS3 / Sass</li><li>JavaScript</li><li>React (en cours)</li></ul>
-          </div>
-          <div class="card skill">
-            <h3 class="skill__group">mobile</h3>
-            <ul><li>Flutter</li><li>Dart</li></ul>
-          </div>
-          <div class="card skill">
-            <h3 class="skill__group">back-end et data</h3>
-            <ul><li>Supabase</li><li>PostgreSQL</li><li>API REST</li></ul>
-          </div>
-          <div class="card skill">
-            <h3 class="skill__group">outils</h3>
-            <ul><li>Git / GitHub</li><li>VS Code</li><li>Figma</li></ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- À propos -->
-    <section class="section" id="a-propos" aria-labelledby="a-propos-titre">
-      <div class="container">
-        <header class="section__head">
-          <p class="eyebrow"><span class="eyebrow__num">03</span>à propos</p>
-          <h2 id="a-propos-titre" class="about__title">
-            Étudiant en 3<sup>e</sup> année de BUT Informatique (parcours Développement Web et Mobile)
-            à l'IUT Charlemagne de Nancy, et développeur en alternance chez Rydge.
-          </h2>
-        </header>
-        <div class="prose">
+      <div class="about">
+        <div class="about__prose">
           <p>
-            Je code depuis mes projets personnels jusqu'à des applications complètes, avec un
-            attrait particulier pour les interfaces soignées et les petits détails qui font la
-            différence. À côté, je développe des sites et des applications pour des clients sous
-            ma micro-entreprise, AC Développement.
+            Étudiant en troisième année de BUT Informatique, parcours Développement Web et
+            Mobile, à l'IUT Charlemagne de Nancy, et développeur en alternance chez Rydge.
           </p>
           <p>
-            En dehors du code, je suis aussi sapeur-pompier volontaire, ce qui n'aide pas à être
-            moins rigoureux sur les deadlines.
+            Sapeur-pompier volontaire depuis 2025. On y apprend à suivre une procédure claire,
+            à rester calme quand ça presse et à ne pas laisser un travail à moitié fait.
+            J'applique la même discipline à vos projets.
+          </p>
+          <p>
+            Passionné d'histoire, j'aime ce qui est construit pour durer. Sur le web, cela
+            veut dire des pages simples, qui chargent vite partout et qui vieillissent bien.
           </p>
         </div>
+
+        <dl class="skills">
+          <div><dt>Web</dt><dd>HTML, CSS, JavaScript, React</dd></div>
+          <div><dt>Mobile</dt><dd>Flutter, Dart</dd></div>
+          <div><dt>Données</dt><dd>Supabase, PostgreSQL, API REST</dd></div>
+          <div><dt>Outils</dt><dd>Git, Figma, Lighthouse</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- Contact -->
-    <section class="section contact" id="contact" aria-labelledby="contact-titre">
-      <div class="container contact__inner">
-        <p class="eyebrow"><span class="eyebrow__num">04</span>contact</p>
-        <h2 id="contact-titre">Un projet en tête&nbsp;? Parlons-en.</h2>
-        <p class="contact__lead">Disponible pour des missions freelance en soirée et le week-end.</p>
-        <div class="btn-row btn-row--center">
-          <a class="btn btn--primary" href="mailto:alexis.couturier.dev@gmail.com">alexis.couturier.dev@gmail.com</a>
-          <a class="btn" href="https://github.com/SpenaLeloup" rel="me">GitHub</a>
-        </div>
-      </div>
+    <section class="contact container" id="contact" aria-labelledby="contact-titre">
+      <p class="label"><span class="numeral">III.</span>Contact</p>
+      <h2 id="contact-titre">Un projet, une question, un devis&nbsp;?</h2>
+      <p class="contact__mail">
+        <a href="mailto:alexis.couturier.dev@gmail.com">alexis.couturier.dev@gmail.com</a>
+      </p>
+      <p class="contact__note">
+        Quelques lignes sur votre activité suffisent, je vous réponds personnellement. Le code de mes projets personnels est sur
+        <a class="link" href="https://github.com/SpenaLeloup" rel="me">GitHub</a>.
+      </p>
     </section>
 
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>© <span data-year>2026</span> Alexis Couturier, codé à la main, sans template.</p>
-    </div>
+  <footer class="site-footer container">
+    <p>© <span data-year>2026</span> Alexis Couturier, AC Développement</p>
+    <p>Écrit à la main, sans framework ni traceur.</p>
   </footer>
 </body>
 </html>

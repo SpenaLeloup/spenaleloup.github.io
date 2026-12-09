@@ -5,12 +5,17 @@ Aucun framework, aucun bundler, aucune dépendance : les fichiers du dépôt son
 
 ## Structure
 
-- `index.html` : page unique (accueil, projets, compétences, à propos, contact)
+- `index.html` : page unique (présentation, engagements mesurés, travaux, parcours, contact)
 - `css/tokens.css` : variables de design (couleurs, typo, espacements)
 - `css/base.css` : reset, typographie, utilitaires, accessibilité
-- `css/components.css` : composants réutilisables (boutons, cartes, tags, terminal, navigation)
+- `css/components.css` : composants réutilisables (label, bouton, lien, monogramme, liste de faits)
 - `css/sections.css` : mise en page propre à chaque section
-- `js/main.js` : menu mobile et lien actif (le site reste utilisable sans JS)
+- `js/main.js` : année du pied de page et poids réel de la page (le site reste complet sans JS)
+
+## Photo
+
+Une seule image sur tout le site : le portrait. Le code à coller est en commentaire dans `index.html`
+(dossier `img/`, AVIF + WebP, 320x400 px, moins de 25 Ko).
 
 ## Tester en local
 
