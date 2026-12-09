@@ -2,31 +2,28 @@
    Design tokens
    Toutes les valeurs partagées du site. Les composants n'utilisent que ces
    variables : changer ce fichier suffit pour décliner la base sur un autre site.
-   Thème clair « papier » par défaut, thème sombre automatique selon le système.
+   Couleurs : bleu marine et jaune de signalisation.
    ========================================================================== */
 :root {
   /* Couleurs */
-  --color-bg: #f3efe6;        /* papier */
-  --color-surface: #ebe5d8;
-  --color-rule: #d3cab8;      /* filets */
-  --color-text: #1c1a17;      /* encre */
-  --color-text-dim: #5a5449;
-  --color-accent: #a3311d;    /* rouge brique, clin d'œil au rouge pompier */
-  --color-accent-hover: #7f2414;
-  --color-on-accent: #fbf8f2;
+  --color-bg: #ffffff;
+  --color-bg-alt: #f2f4f7;
+  --color-line: #dde1e8;
+  --color-text: #14181f;
+  --color-text-dim: #4a5260;
+  --color-navy: #1b2a4a;
+  --color-navy-hover: #2c4373;
+  --color-yellow: #ffcc00;
+  --color-on-navy: #ffffff;
 
   /* Typographie : piles système, aucune police téléchargée */
-  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Charter, "Bitstream Charter", "URW Palladio L", Georgia, serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
-  --text-xs: 0.78rem;
   --text-sm: 0.9rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-h3: 1.3rem;
-  --text-h2: clamp(1.6rem, 1.2rem + 1.6vw, 2.2rem);
-  --text-h1: clamp(2.1rem, 1.3rem + 3.2vw, 3.6rem);
+  --text-base: 1.0625rem;
+  --text-lg: 1.2rem;
+  --text-h2: 1.6rem;
+  --text-h1: clamp(1.9rem, 1.3rem + 2.6vw, 3rem);
 
   /* Espacements */
   --space-1: 0.25rem;
@@ -39,24 +36,10 @@
   --space-section: clamp(2.5rem, 1.5rem + 3vw, 4rem);
 
   /* Formes */
-  --radius: 4px;
-  --container: 68rem;
+  --radius: 6px;
+  --container: 60rem;
   --gutter: clamp(1.25rem, 0.5rem + 3vw, 2.5rem);
 
   /* Mouvement */
-  --duration: 180ms;
-  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-bg: #15130f;
-    --color-surface: #1e1b16;
-    --color-rule: #37312a;
-    --color-text: #ece6da;
-    --color-text-dim: #aaa293;
-    --color-accent: #e88a6f;
-    --color-accent-hover: #f2a48d;
-    --color-on-accent: #1a0e0a;
-  }
+  --duration: 150ms;
 }

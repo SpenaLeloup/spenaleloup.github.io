@@ -20,29 +20,27 @@ body {
 
 h1, h2, h3 {
   margin: 0;
-  font-family: var(--font-display);
-  font-weight: 500;
-  line-height: 1.15;
-  letter-spacing: -0.01em;
-  text-wrap: balance;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
 }
-h2 { font-size: var(--text-h2); }
-h3 { font-size: var(--text-h3); }
+h1 { font-size: var(--text-h1); }
+h2 { font-size: var(--text-h2); margin-bottom: var(--space-5); }
+h3 { font-size: var(--text-base); }
 
 p { margin: 0; }
-p, li, dd { text-wrap: pretty; }
-strong { font-weight: 600; }
-ul, ol { margin: 0; padding: 0; list-style: none; }
+ul { margin: 0; padding: 0; list-style: none; }
 dl, dd { margin: 0; }
 
-a { color: inherit; }
+a { color: var(--color-navy); text-underline-offset: 0.2em; }
+a:hover { color: var(--color-navy-hover); }
 
 :focus-visible {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 3px;
+  outline: 3px solid var(--color-navy);
+  outline-offset: 2px;
 }
 
-::selection { background: var(--color-accent); color: var(--color-on-accent); }
+::selection { background: var(--color-yellow); color: var(--color-text); }
 
 /* Utilitaires */
 .container {
@@ -68,16 +66,12 @@ a { color: inherit; }
   top: -100px;
   z-index: 10;
   padding: var(--space-2) var(--space-4);
-  background: var(--color-accent);
-  color: var(--color-on-accent);
+  background: var(--color-yellow);
+  color: var(--color-text);
 }
 .skip-link:focus { top: var(--space-4); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
