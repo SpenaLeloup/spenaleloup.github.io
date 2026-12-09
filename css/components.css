@@ -1,25 +1,8 @@
 /* ==========================================================================
-   Composants réutilisables : label, bouton, lien, monogramme, liste de faits
+   Composants réutilisables : bouton, surlignage, étiquette, liste de compétences
    ========================================================================== */
 
-/* Label : petit intitulé monospace au-dessus des titres */
-.label {
-  margin-bottom: var(--space-3);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--color-text-dim);
-}
-.numeral {
-  margin-right: var(--space-2);
-  font-family: var(--font-display);
-  font-size: 1.15em;
-  letter-spacing: 0;
-  color: var(--color-accent);
-}
-
-/* Bouton : un seul style, plein, sans effet superflu */
+/* Bouton */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -28,55 +11,31 @@
   border-radius: var(--radius);
   background: var(--color-accent);
   color: var(--color-on-accent);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color var(--duration);
+}
+.btn:hover { background: var(--color-accent-hover); color: var(--color-on-accent); }
+
+/* Étiquette */
+.tag {
+  margin-left: var(--space-2);
+  padding: 0.1em 0.5em;
+  border-radius: var(--radius);
+  background: var(--color-bg-alt);
+  color: var(--color-text-dim);
+  font-size: var(--text-sm);
   font-weight: 600;
-  text-decoration: none;
-  transition: background-color var(--duration) var(--ease);
+  vertical-align: 0.1em;
 }
-.btn:hover { background: var(--color-accent-hover); }
 
-/* Lien souligné, soulignement qui s'épaissit au survol */
-.link {
-  text-decoration: underline;
-  text-decoration-color: var(--color-accent);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.25em;
-  transition: text-decoration-thickness var(--duration) var(--ease);
-}
-.link:hover { text-decoration-thickness: 3px; }
-
-/* Monogramme : marque typographique, sans image */
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-3);
-  text-decoration: none;
-}
-.brand__mark {
-  display: grid;
-  place-items: center;
-  width: 2.25rem;
-  height: 2.25rem;
-  border: 1px solid var(--color-text);
-  font-family: var(--font-display);
-  font-size: 0.95rem;
-  letter-spacing: 0.04em;
-}
-.brand__name { font-family: var(--font-display); font-size: var(--text-lg); }
-
-/* Liste de faits : intitulé / valeur sur une ligne, séparée par un filet */
-
+/* Liste intitulé / valeur */
 .skills > div {
   display: grid;
-  grid-template-columns: 7rem 1fr;
+  grid-template-columns: 6rem 1fr;
   gap: var(--space-4);
-  padding-block: var(--space-3);
-  border-top: 1px solid var(--color-rule);
+  padding-block: var(--space-2);
+  border-bottom: 1px solid var(--color-line);
 }
-.skills dt {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--color-text-dim);
-  padding-top: 0.2em;
-}
+.skills dt { font-weight: 700; }
+.skills dd { color: var(--color-text-dim); }

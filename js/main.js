@@ -16,7 +16,7 @@
       var bytes = 0;
       entries.forEach(function (e) { bytes += e.encodedBodySize || 0; });
       if (bytes > 0) {
-        weight.innerHTML = Math.round(bytes / 1024) + "<small>&nbsp;Ko</small>";
+        weight.textContent = Math.round(bytes / 1024) + "\u00a0Ko";
       }
     }, 0);
   });

@@ -4,18 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alexis Couturier, développeur web à Nancy</title>
-  <meta name="description" content="Alexis Couturier, développeur web et mobile à Nancy (AC Développement). Sites vitrines sobres, rapides et accessibles pour les artisans et indépendants.">
+  <meta name="description" content="Alexis Couturier, développeur web à Nancy. Je crée des sites vitrines pour les artisans et les petites entreprises (AC Développement).">
   <meta name="author" content="Alexis Couturier">
-  <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#15130f" media="(prefers-color-scheme: dark)">
-  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#12151b">
+  <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://spenaleloup.github.io/">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://spenaleloup.github.io/">
   <meta property="og:title" content="Alexis Couturier, développeur web à Nancy">
-  <meta property="og:description" content="Sites vitrines sobres, rapides et accessibles, faits main pour les artisans et indépendants.">
+  <meta property="og:description" content="Je crée des sites vitrines pour les artisans et les petites entreprises.">
   <!-- TODO : ajouter og:image (1200x630) une fois la photo fournie -->
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -28,158 +27,129 @@
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-  <header class="site-header container">
-    <a class="brand" href="#contenu">
-      <span class="brand__mark" aria-hidden="true">AC</span>
-      <span class="brand__name">Alexis Couturier</span>
-    </a>
-    <nav aria-label="Navigation principale">
-      <ul class="nav">
-        <li><a href="#travaux">Travaux</a></li>
-        <li><a href="#parcours">Parcours</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#contenu">AC Développement</a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav">
+          <li><a href="#avant-apres">Avant / après</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#moi">Qui suis-je</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main id="contenu">
 
-    <!-- Présentation -->
     <section class="intro container" aria-labelledby="intro-titre">
-      <div class="intro__text">
-        <p class="label">Développeur web &amp; mobile, Nancy</p>
-        <h1 id="intro-titre" class="intro__title">
-          Des sites sobres, rapides et faits main, pour celles et ceux qui font
-          <em>un vrai métier</em>.
-        </h1>
-        <p class="intro__lead">
-          Je m'appelle Alexis. Je conçois des sites vitrines pour les artisans et les
-          indépendants : clairs pour vos clients, légers pour la planète, et pensés pour
-          durer. Étudiant en BUT&nbsp;3 Informatique, en alternance chez Rydge, je travaille
-          pour vous en soirée et le week-end sous le nom d'<strong>AC&nbsp;Développement</strong>.
-        </p>
-        <p class="intro__actions">
-          <a class="btn" href="mailto:alexis.couturier.dev@gmail.com">M'écrire</a>
-          <a class="link" href="#travaux">Voir mes travaux</a>
-        </p>
+      <!--
+        Photo (seule image du site). Quand elle sera fournie, remplacer le <div class="photo__ph"> par :
+        <img src="img/alexis.avif" alt="Alexis Couturier" width="320" height="320" fetchpriority="high">
+        (ou <picture> avec une source AVIF et une image WebP). Cible : 320x320 px, moins de 20 Ko.
+      -->
+      <div class="photo">
+        <div class="photo__ph" role="img" aria-label="Photo d'Alexis Couturier (à venir)">AC</div>
       </div>
 
-      <!--
-        Emplacement de la photo (une seule image sur tout le site).
-        Quand la photo sera fournie, remplacer le <div class="portrait__ph"> par :
-        <picture>
-          <source srcset="img/alexis.avif" type="image/avif">
-          <img src="img/alexis.webp" alt="Alexis Couturier" width="320" height="400"
-               fetchpriority="high" decoding="async">
-        </picture>
-        Cible : 320x400 px, moins de 25 Ko en AVIF.
-      -->
-      <figure class="portrait">
-        <div class="portrait__ph" role="img" aria-label="Emplacement de la photo d'Alexis Couturier">AC</div>
-        <figcaption>Alexis Couturier, Nancy, 2026</figcaption>
-      </figure>
+      <div class="intro__text">
+        <h1 id="intro-titre">Bonjour, je suis Alexis Couturier, développeur web à Nancy.</h1>
+        <p class="intro__lead">
+          Je crée des sites vitrines pour les artisans et les petites entreprises,
+          sous le nom AC Développement. Je travaille pour mes clients le soir et le week-end.
+        </p>
+        <p class="intro__actions">
+          <a class="btn" href="mailto:alexis.couturier.dev@gmail.com">Me contacter</a>
+        </p>
+      </div>
     </section>
 
-    <!-- Engagements mesurables : la promesse faite aux clients -->
-    <section class="pledge container" aria-labelledby="pledge-titre">
-      <h2 id="pledge-titre" class="visually-hidden">Ce que ce site prouve</h2>
-      <dl class="pledge__list">
-        <div><dt>Performance</dt><dd>100<small>/100</small></dd></div>
-        <div><dt>Accessibilité</dt><dd>100<small>/100</small></dd></div>
-        <div><dt>Poids de la page</dt><dd data-weight>&lt;25<small>&nbsp;Ko</small></dd></div>
-        <div><dt>Cookies et traceurs</dt><dd>0</dd></div>
-      </dl>
-      <p class="pledge__note">
-        Mesuré sur cette page même. C'est le niveau que je vise pour chaque site que je livre.
+    <section class="block container" id="avant-apres" aria-labelledby="aa-titre">
+      <h2 id="aa-titre">Avant / après</h2>
+      <p class="aa__intro">
+        J'ai construit deux fois le même site pour une menuiserie fictive. La première version
+        est faite comme beaucoup de sites d'artisans : un thème, des bibliothèques complètes et
+        des photos pas redimensionnées. La deuxième est faite comme je travaille.
+      </p>
+      <div class="table-wrap">
+        <table class="aa">
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Avant</th><th scope="col">Après</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Poids de la page</th><td>6,2 Mo</td><td>139 Ko</td></tr>
+            <tr><th scope="row">Fichiers chargés</th><td>22</td><td>6</td></tr>
+            <tr><th scope="row">Affichage sur mobile</th><td>35 s</td><td>1,2 s</td></tr>
+            <tr><th scope="row">Note de performance</th><td>58/100</td><td>100/100</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="aa__links">
+        <a href="exemple/avant/">Voir la version avant</a>
+        <a href="exemple/apres/">Voir la version après</a>
+      </p>
+      <p class="aa__note">
+        Mesures Lighthouse sur mobile, avec une connexion 4G lente simulée.
+        Ce portfolio, lui, pèse <span data-weight>moins de 20 Ko</span>.
       </p>
     </section>
 
-    <!-- Travaux -->
-    <section class="block container" id="travaux" aria-labelledby="travaux-titre">
-      <header class="block__head">
-        <p class="label"><span class="numeral">I.</span>Travaux</p>
-        <h2 id="travaux-titre">Quelques réalisations</h2>
-      </header>
-
-      <ol class="works">
-        <li class="work">
-          <h3 class="work__title">Pifomètre</h3>
-          <p class="work__desc">
-            Convertisseur d'unités rapide et sans friction, en application mobile et en
-            version web. Mon projet le plus abouti, bientôt publié.
-          </p>
-          <p class="work__meta">Flutter · Dart · Web</p>
+    <section class="block container" id="projets" aria-labelledby="projets-titre">
+      <h2 id="projets-titre">Projets</h2>
+      <ul class="projects">
+        <li class="project">
+          <h3>Pifomètre</h3>
+          <p>Une application de conversion d'unités, sur mobile et sur le web. C'est mon plus gros projet, il sera bientôt publié.</p>
+          <p class="project__tech">Flutter, Dart</p>
         </li>
-        <li class="work">
-          <h3 class="work__title">Tableau de bord</h3>
-          <p class="work__desc">
-            Démo d'un tableau de bord avec filtres par période : le genre d'outil interne
-            qu'une petite entreprise peut utiliser au quotidien.
-          </p>
-          <p class="work__meta">JavaScript · SVG <span class="work__status">en cours</span></p>
+        <li class="project">
+          <h3>Tableau de bord <span class="tag">en cours</span></h3>
+          <p>Une démo de tableau de bord avec des filtres par période.</p>
+          <p class="project__tech">JavaScript, SVG</p>
         </li>
-        <li class="work">
-          <h3 class="work__title">Générateur de palettes</h3>
-          <p class="work__desc">
-            Petit outil qui propose des palettes de couleurs harmonieuses, copiables en un
-            clic. Utile pour choisir l'identité d'un site.
-          </p>
-          <p class="work__meta">JavaScript <span class="work__status">en cours</span></p>
+        <li class="project">
+          <h3>Générateur de palettes <span class="tag">en cours</span></h3>
+          <p>Un petit outil pour trouver des couleurs qui vont bien ensemble et les copier en un clic.</p>
+          <p class="project__tech">JavaScript</p>
         </li>
-      </ol>
+      </ul>
     </section>
 
-    <!-- Parcours : à propos + savoir-faire -->
-    <section class="block container" id="parcours" aria-labelledby="parcours-titre">
-      <header class="block__head">
-        <p class="label"><span class="numeral">II.</span>Parcours</p>
-        <h2 id="parcours-titre">Qui vous écrit</h2>
-      </header>
-
-      <div class="about">
-        <div class="about__prose">
+    <section class="block container" id="moi" aria-labelledby="moi-titre">
+      <h2 id="moi-titre">Qui suis-je</h2>
+      <div class="me">
+        <div class="me__text">
           <p>
-            Étudiant en troisième année de BUT Informatique, parcours Développement Web et
-            Mobile, à l'IUT Charlemagne de Nancy, et développeur en alternance chez Rydge.
+            J'étudie à l'IUT Charlemagne de Nancy, en BUT Informatique parcours Développement
+            Web et Mobile. En parallèle, je suis développeur en alternance chez Rydge.
           </p>
           <p>
-            Sapeur-pompier volontaire depuis 2025. On y apprend à suivre une procédure claire,
-            à rester calme quand ça presse et à ne pas laisser un travail à moitié fait.
-            J'applique la même discipline à vos projets.
-          </p>
-          <p>
-            Passionné d'histoire, j'aime ce qui est construit pour durer. Sur le web, cela
-            veut dire des pages simples, qui chargent vite partout et qui vieillissent bien.
+            Je suis aussi sapeur-pompier volontaire depuis 2025, et passionné d'histoire.
           </p>
         </div>
-
         <dl class="skills">
           <div><dt>Web</dt><dd>HTML, CSS, JavaScript, React</dd></div>
           <div><dt>Mobile</dt><dd>Flutter, Dart</dd></div>
-          <div><dt>Données</dt><dd>Supabase, PostgreSQL, API REST</dd></div>
-          <div><dt>Outils</dt><dd>Git, Figma, Lighthouse</dd></div>
+          <div><dt>Données</dt><dd>Supabase, PostgreSQL</dd></div>
+          <div><dt>Outils</dt><dd>Git, Figma</dd></div>
         </dl>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="contact container" id="contact" aria-labelledby="contact-titre">
-      <p class="label"><span class="numeral">III.</span>Contact</p>
-      <h2 id="contact-titre">Un projet, une question, un devis&nbsp;?</h2>
-      <p class="contact__mail">
-        <a href="mailto:alexis.couturier.dev@gmail.com">alexis.couturier.dev@gmail.com</a>
-      </p>
-      <p class="contact__note">
-        Quelques lignes sur votre activité suffisent, je vous réponds personnellement. Le code de mes projets personnels est sur
-        <a class="link" href="https://github.com/SpenaLeloup" rel="me">GitHub</a>.
-      </p>
+    <section class="contact" id="contact" aria-labelledby="contact-titre">
+      <div class="container">
+        <h2 id="contact-titre">Contact</h2>
+        <p>Pour un site, une question ou un devis, écrivez-moi :</p>
+        <p class="contact__mail"><a href="mailto:alexis.couturier.dev@gmail.com">alexis.couturier.dev@gmail.com</a></p>
+        <p>Mes projets personnels sont aussi sur <a href="https://github.com/SpenaLeloup" rel="me">GitHub</a>.</p>
+      </div>
     </section>
 
   </main>
 
   <footer class="site-footer container">
-    <p>© <span data-year>2026</span> Alexis Couturier, AC Développement</p>
-    <p>Écrit à la main, sans framework ni traceur.</p>
+    <p>© <span data-year>2026</span> Alexis Couturier, AC Développement, Nancy</p>
   </footer>
 </body>
 </html>
