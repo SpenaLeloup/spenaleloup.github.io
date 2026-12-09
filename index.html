@@ -32,6 +32,7 @@
       <a class="brand" href="#contenu">AC Développement</a>
       <nav aria-label="Navigation principale">
         <ul class="nav">
+          <li><a href="#avant-apres">Avant / après</a></li>
           <li><a href="#projets">Projets</a></li>
           <li><a href="#moi">Qui suis-je</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -64,11 +65,33 @@
       </div>
     </section>
 
-    <section class="proof container" aria-label="Performances de ce site">
-      <p>
-        Ce site pèse <strong data-weight>moins de 25 Ko</strong> et obtient 100/100 sur
-        les quatre notes de Lighthouse, l'outil de Google qui mesure la qualité d'une page.
-        Les sites que je livre suivent les mêmes règles.
+    <section class="block container" id="avant-apres" aria-labelledby="aa-titre">
+      <h2 id="aa-titre">Avant / après</h2>
+      <p class="aa__intro">
+        J'ai construit deux fois le même site pour une menuiserie fictive. La première version
+        est faite comme beaucoup de sites d'artisans : un thème, des bibliothèques complètes et
+        des photos pas redimensionnées. La deuxième est faite comme je travaille.
+      </p>
+      <div class="table-wrap">
+        <table class="aa">
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Avant</th><th scope="col">Après</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Poids de la page</th><td>4,6 Mo</td><td>12 Ko</td></tr>
+            <tr><th scope="row">Fichiers chargés</th><td>19</td><td>2</td></tr>
+            <tr><th scope="row">Affichage sur mobile</th><td>19,1 s</td><td>0,8 s</td></tr>
+            <tr><th scope="row">Note de performance</th><td>59/100</td><td>100/100</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="aa__links">
+        <a href="exemple/avant/">Voir la version avant</a>
+        <a href="exemple/apres/">Voir la version après</a>
+      </p>
+      <p class="aa__note">
+        Mesures Lighthouse sur mobile, avec une connexion 4G lente simulée.
+        Ce portfolio, lui, pèse <span data-weight>moins de 20 Ko</span>.
       </p>
     </section>
 

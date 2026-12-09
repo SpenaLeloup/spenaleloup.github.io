@@ -67,9 +67,18 @@
   .photo__ph, .photo img { width: 10rem; height: 10rem; font-size: 2.4rem; }
 }
 
-/* Preuve : les scores de ce site */
-.proof p { max-width: 40rem; color: var(--color-text-dim); }
-.proof strong { color: var(--color-text); }
+/* Avant / après */
+.aa__intro { max-width: 40rem; color: var(--color-text-dim); }
+.table-wrap { overflow-x: auto; margin-top: var(--space-5); }
+.aa { width: 100%; max-width: 40rem; border-collapse: collapse; }
+.aa th, .aa td { padding: var(--space-3) var(--space-4) var(--space-3) 0; text-align: left; border-bottom: 1px solid var(--color-line); }
+.aa thead th { font-size: var(--text-sm); color: var(--color-text-dim); font-weight: 600; }
+.aa tbody th { font-weight: 400; color: var(--color-text-dim); }
+.aa td { font-weight: 700; font-variant-numeric: tabular-nums; }
+.aa td:last-child { color: var(--color-accent); }
+.aa__links { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-5); margin-top: var(--space-5); }
+.aa__links a { display: inline-block; padding-block: var(--space-2); font-weight: 600; }
+.aa__note { margin-top: var(--space-3); font-size: var(--text-sm); color: var(--color-text-dim); }
 
 /* Blocs */
 .block { padding-top: var(--space-section); }
